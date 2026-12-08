@@ -5,9 +5,11 @@ title: Holybro Kakute H7 飞控板 PX4 固件烧写
 mathjax: false
 ---
 
-主要参考文献：[Kakute H7 刷写 px4 固件 -CSDN博客](https://blog.csdn.net/qq_44998513/article/details/131630998)， [Holybro Kakute H7 | PX4 Guide (main)](https://docs.px4.io/main/en/flight_controller/kakuteh7.html#holybro-kakute-h7)。
+[返回首页](./)
 
-根据 [Holybro Kakute H7 | PX4 Guide (main)](https://docs.px4.io/main/en/flight_controller/kakuteh7.html#holybro-kakute-h7) 的说明：
+主要参考文献：[Kakute H7 刷写 px4 固件 -CSDN博客](https://blog.csdn.net/qq_44998513/article/details/131630998)， [Holybro Kakute H7, PX4 Guide (main)](https://docs.px4.io/main/en/flight_controller/kakuteh7.html#holybro-kakute-h7)。
+
+根据 [Holybro Kakute H7, PX4 Guide (main)](https://docs.px4.io/main/en/flight_controller/kakuteh7.html#holybro-kakute-h7) 的说明：
 
 ```
 The board comes pre-installed with Betaflight. Before PX4 firmware can be installed, the PX4 bootloader must be flashed. 

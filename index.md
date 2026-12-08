@@ -25,7 +25,10 @@ On-Manifold MPC 算法复现：
 
 -- 笔记 --
 
-<a href="https://oliverwu.top/file/fast_lio_note.pdf" target="_blank">FAST_LIO 论文梳理</a>
+FAST_LIO 论文梳理：（中）
+<a href="https://oliverwu.top/file/fast_lio_note.pdf" target="_blank">PDF</a> / <a href="https://oliverwu.top/file/fast_lio_note.pptx" target="_blank">PPTX</a>；
+(English)
+<a href="https://oliverwu.top/file/fast_lio_note-en.pdf" target="_blank">PDF</a> / <a href="https://oliverwu.top/file/fast_lio_note-en.pptx" target="_blank">PPTX</a>
 
 <a href="https://oliverwu.top/file/On_Manifold_LIO_and_MPC.pdf" target="_blank">流形上的误差传播：FAST_LIO 与 On-Manifold MPC</a>
 
